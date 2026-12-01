@@ -1,0 +1,17 @@
+{
+  "name": "prime-number-checker-module",
+  "version": "1.0.0",
+  "description": "This package runs through a given number to check if it is a prime number",
+  "keywords": [
+    "number",
+    "checker",
+    "prime"
+  ],
+  "license": "MIT",
+  "author": "ifritsorcerer",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.test.js"
+  }
+}
